@@ -1,0 +1,7 @@
+{
+  "name": "Copy of EcoExplain: Waste & Recycling Bot",
+  "description": "A specialized AI assistant designed to educate users on waste segregation, recycling processes, composting, and hazardous waste disposal using grounded knowledge and visual identification.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
